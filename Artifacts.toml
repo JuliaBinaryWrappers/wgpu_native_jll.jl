@@ -1,0 +1,160 @@
+[[wgpu_native]]
+arch = "aarch64"
+git-tree-sha1 = "7064a0fc96402ba454c2b0af88a6230d0c54dfab"
+os = "macos"
+
+    [[wgpu_native.download]]
+    sha256 = "6edc9a81b8f06b9628e1cac4a578a3e2a9de69f2ef1d69137c9a2f92e46869ff"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.aarch64-apple-darwin.tar.gz"
+[[wgpu_native]]
+arch = "aarch64"
+git-tree-sha1 = "e629f2de571ce2ae91b9ec76eeaba0fffac1ed10"
+libc = "glibc"
+os = "linux"
+
+    [[wgpu_native.download]]
+    sha256 = "380f98bc0876b8be87f0290406bc411486dd2c8e3aa293a6a88cacfb5e612c9a"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.aarch64-linux-gnu.tar.gz"
+[[wgpu_native]]
+arch = "aarch64"
+git-tree-sha1 = "cd6d888a3311e6fb72a759a1feb0742d86d8b8dc"
+libc = "musl"
+os = "linux"
+
+    [[wgpu_native.download]]
+    sha256 = "152f23be2c428f3d3f78ee7d952e605993ac7d4de6550d90f374a2dc65c21202"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.aarch64-linux-musl.tar.gz"
+[[wgpu_native]]
+arch = "aarch64"
+git-tree-sha1 = "20438587b957824db8cadce7981d447009248e79"
+os = "freebsd"
+
+    [[wgpu_native.download]]
+    sha256 = "a88b7fc542e8ee6da7c99315b3496536ce8b20b89ad8f974e6aebdfe316bb615"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.aarch64-unknown-freebsd.tar.gz"
+[[wgpu_native]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "b4f67e8f2999e9571df0b520428c6d163aec76a8"
+libc = "glibc"
+os = "linux"
+
+    [[wgpu_native.download]]
+    sha256 = "fef4bf9647f3684a8ba5f82642fc96674d2d79cbef59a8182728fa0ecb73ccd8"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.armv6l-linux-gnueabihf.tar.gz"
+[[wgpu_native]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "30884354ddb2611b8b9fb2878f12c4557e7e9406"
+libc = "musl"
+os = "linux"
+
+    [[wgpu_native.download]]
+    sha256 = "707631df5cbde73a279458cc2ea40cbac6815613e4a0f01ea45606189acac9fd"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.armv6l-linux-musleabihf.tar.gz"
+[[wgpu_native]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "8d25aa7da74356e1e6a295467766f2d18b36e6ca"
+libc = "glibc"
+os = "linux"
+
+    [[wgpu_native.download]]
+    sha256 = "619de5e6851f06ec43b39677528ef9de706d46c9afaf9d2dcbf5fa7e15d7b83c"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.armv7l-linux-gnueabihf.tar.gz"
+[[wgpu_native]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "7610db3f533577c1a2ca775c8ae03d8b5cdb3c39"
+libc = "musl"
+os = "linux"
+
+    [[wgpu_native.download]]
+    sha256 = "d36a7bba24188cdca0f9671597bea7c34e12eea9bc2840bb129de1dd0ca947e3"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.armv7l-linux-musleabihf.tar.gz"
+[[wgpu_native]]
+arch = "i686"
+git-tree-sha1 = "73eeeadc3891fe4a569c0cec3122222d2ea811a3"
+libc = "glibc"
+os = "linux"
+
+    [[wgpu_native.download]]
+    sha256 = "cc1bb2f2aaee267a7168915c511c46cf8fcee8e8471cc7d5a78852f3acbe16a6"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.i686-linux-gnu.tar.gz"
+[[wgpu_native]]
+arch = "i686"
+git-tree-sha1 = "2bd922ff481d2d7492c60acd0979f2cd2247f13b"
+libc = "musl"
+os = "linux"
+
+    [[wgpu_native.download]]
+    sha256 = "8e89f6df7a28bbbf3bcad97e45bb23cefdc59aa15d0d476342061715330f880b"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.i686-linux-musl.tar.gz"
+[[wgpu_native]]
+arch = "i686"
+git-tree-sha1 = "4e110b39e27ba1bd972cace931dd7ae160970e9d"
+os = "windows"
+
+    [[wgpu_native.download]]
+    sha256 = "003d2acce7f5e12bb9c1c3ea8897b770ec0237798c0e9d59ce13120f8a73575e"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.i686-w64-mingw32.tar.gz"
+[[wgpu_native]]
+arch = "powerpc64le"
+git-tree-sha1 = "4d11a848f5c491d34987347b5da3a8281a3b576e"
+libc = "glibc"
+os = "linux"
+
+    [[wgpu_native.download]]
+    sha256 = "1496fb0822b119114bbc032762b54cc6f580f942e7695efd1bf2f8fb2aaf037b"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.powerpc64le-linux-gnu.tar.gz"
+[[wgpu_native]]
+arch = "riscv64"
+git-tree-sha1 = "6cdcd14df42d377d66208ffb50c8895d3449ffeb"
+libc = "glibc"
+os = "linux"
+
+    [[wgpu_native.download]]
+    sha256 = "8a20fc357ad3a5b917d83082948659afb8e048f25c655450f0ca47cc8c25144a"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.riscv64-linux-gnu.tar.gz"
+[[wgpu_native]]
+arch = "x86_64"
+git-tree-sha1 = "d56a9e86d16a9167f43a4d5c5f39cef430ab0b14"
+os = "macos"
+
+    [[wgpu_native.download]]
+    sha256 = "f6f1c1029eba3142fc45a90e029dc0bba1396b196d54c2f39cb706a0d643154e"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.x86_64-apple-darwin.tar.gz"
+[[wgpu_native]]
+arch = "x86_64"
+git-tree-sha1 = "e2957c647a0eb6f614c258ec72d77430b8e18292"
+libc = "glibc"
+os = "linux"
+
+    [[wgpu_native.download]]
+    sha256 = "9b0c680addf879cebd72884c2e658b1f69710903aa10d5b2c62243665e18d458"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.x86_64-linux-gnu.tar.gz"
+[[wgpu_native]]
+arch = "x86_64"
+git-tree-sha1 = "4955c6e8545d169b9dbad1813b9a4ef84731fe14"
+libc = "musl"
+os = "linux"
+
+    [[wgpu_native.download]]
+    sha256 = "0e2d59ff9e42c5f07c219982396899974eadbe39ec92bdfe496e863010212ad2"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.x86_64-linux-musl.tar.gz"
+[[wgpu_native]]
+arch = "x86_64"
+git-tree-sha1 = "ba5a20c4764f5a91dd26e763ddd4791dd25828d9"
+os = "freebsd"
+
+    [[wgpu_native.download]]
+    sha256 = "bbb301dcd1c3ab0421ede9fd26eb658a00c562f4ef8e63a97ee1e6c6b6d127da"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.x86_64-unknown-freebsd.tar.gz"
+[[wgpu_native]]
+arch = "x86_64"
+git-tree-sha1 = "d682c0e3cdf27eeae74f969976ef65d2106b95f2"
+os = "windows"
+
+    [[wgpu_native.download]]
+    sha256 = "6c427be62299cb77dcf7aa016ace7b82c9ee88451eb9fb434e4b1953017276ca"
+    url = "https://github.com/JuliaBinaryWrappers/wgpu_native_jll.jl/releases/download/wgpu_native-v29.0.101+0/wgpu_native.v29.0.101.x86_64-w64-mingw32.tar.gz"
